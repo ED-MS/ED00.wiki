@@ -3,3 +3,5 @@ See pdf 3D
 2. Install flange ring (15) - see pdf 3D
 3. Install rigid flange coupling (10)
 
+![](002001.jpg)
+
